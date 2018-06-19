@@ -1,2 +1,7 @@
 ![](https://demo.ignitiontransform.com/images/transform.png)
-Welcome to the ignitiontransform wiki!
+### Tasks
+* Assign
+* CSV 
+* Delete Data
+* Delete File
+*
